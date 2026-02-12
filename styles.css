@@ -1,0 +1,73 @@
+body{
+	background-color:#90D5FF;
+	
+}
+nav a {
+	display:inline-block;
+	width: 150px;
+	padding: 25px;
+	background-color:blue;
+	text-decoration:none;
+	color:white;
+	float:center;
+	font-size:40px;
+	font-family:arial;
+}
+nav {
+	text-align:center;
+}
+nav a:visited{
+	color:white;
+
+}
+.sonic1secret{
+	float:left;
+	
+
+}
+.monkeybar{
+	float:right;
+
+}
+h2{
+	font-family:arial;
+	text-align:left;
+	font-size:75px;
+}
+
+p {
+  font-size:30pt;
+  font-family:sans-serif;
+}
+.sonicCDsecret{
+	float:right;
+
+
+}
+.origins{
+	float:right;
+
+
+}
+.designs{
+	float:right;
+
+
+}
+.SA1{
+	float:right;
+
+
+}
+.SONIC1BOX{
+	float:left;
+
+
+}
+.UNLEASH{
+	float:left;
+
+
+}
+
+
